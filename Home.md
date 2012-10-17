@@ -1,1 +1,1 @@
-Welcome to the docpad-extras wiki!
+Welcome to the wiki!
