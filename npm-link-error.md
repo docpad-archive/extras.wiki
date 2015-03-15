@@ -2,7 +2,7 @@ From https://youtu.be/EXb0H84cx-A?t=28m14s
 
 For when seeing this error when running `npm link` for docpad:
 ```
-(precise)mikeumus@localhost:~/Downloads/Bevry/DocPad/Dev/docpad$ sudo npm link
+$ npm link
 npm ERR! Linux 3.8.11
 npm ERR! argv "/usr/local/bin/node" "/usr/local/bin/npm" "link"
 npm ERR! node v0.12.0
